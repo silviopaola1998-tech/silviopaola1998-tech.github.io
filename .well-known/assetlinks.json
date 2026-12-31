@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.silviopaola1998_tech.twa",
+        "sha256_cert_fingerprints": ["62:90:EF:3B:B1:25:0E:89:5C:33:1D:D0:29:02:94:F3:34:2E:A8:9E:80:DF:F0:DA:BA:40:4D:60:80:B2:AE:E7"]
+      }
+    }]
